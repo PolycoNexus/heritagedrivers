@@ -1,3 +1,6 @@
+# Webroot freigeben (das .htaccess im Projektordner sperrt alles andere)
+Require all granted
+
 Options -Indexes
 DirectoryIndex index.php
 
