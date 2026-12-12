@@ -6,6 +6,18 @@ function db(): PDO
     static $pdo = null;
     if ($pdo === null) {
         $c = $GLOBALS['config']['db'];
+        // Zugangsdaten direkt aus der von cyon erzeugten .env-Datei lesen (Passwort nie im Code).
+        if (!empty($c['env_file']) && is_readable($c['env_file'])) {
+            $env = [];
+            foreach (file($c['env_file'], FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) as $line) {
+                if (preg_match('/^\s*([A-Z_]+)\s*=\s*(.*)\s*$/', $line, $mm)) {
+                    $env[$mm[1]] = trim($mm[2], "\"'");
+                }
+            }
+            $c['dsn'] = sprintf('mysql:host=%s;dbname=%s;charset=utf8mb4', $env['CYON_DB_HOST'] ?? 'localhost', $env['CYON_DB_NAME'] ?? '');
+            $c['user'] = $env['CYON_DB_USER'] ?? null;
+            $c['password'] = $env['CYON_DB_PASSWORD'] ?? null;
+        }
         $pdo = new PDO($c['dsn'], $c['user'] ?? null, $c['password'] ?? null, [
             PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
