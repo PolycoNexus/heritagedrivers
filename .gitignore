@@ -1,0 +1,19 @@
+# Zugangsdaten – nie ins Repository
+config/config.php
+.env
+
+# Backups und Datenexporte mit Personendaten
+*.backup
+*.backup.gz
+*.sql.gz
+import-daten*.sql
+database/export/
+
+# Hochgeladene Inhalte leben nur auf dem Server
+public/uploads/events/*
+!public/uploads/events/.gitkeep
+storage/event-files/*
+!storage/event-files/.gitkeep
+
+.DS_Store
+Thumbs.db
