@@ -21,7 +21,7 @@ return [
 
     // Platzhalter im Footer, bis die Vereinsdaten feststehen
     'club' => [
-        'seat' => '[VEREINSSITZ]',
+        'seat' => 'Schweiz',
         'email' => 'info@heritagedrivers.ch',
     ],
 ];
