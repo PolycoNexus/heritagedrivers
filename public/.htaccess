@@ -20,3 +20,5 @@ RewriteRule ^ index.php [QSA,L]
     Header set Cache-Control "public, max-age=604800"
   </FilesMatch>
 </IfModule>
+
+AddType application/manifest+json .webmanifest

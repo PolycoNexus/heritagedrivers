@@ -1,0 +1,16 @@
+{
+  "name": "The Heritage Drivers",
+  "short_name": "Heritage Drivers",
+  "description": "Private Fahrergesellschaft für klassische britische Automobile",
+  "lang": "de-CH",
+  "start_url": "/mitglieder",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0B0B0A",
+  "theme_color": "#0B0B0A",
+  "icons": [
+    { "src": "/assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/assets/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
