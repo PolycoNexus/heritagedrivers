@@ -28,12 +28,14 @@ h3 { font-weight: 600; }
 .site-header { border-bottom: 1px solid var(--line); }
 .site-header .wrap { padding-top: 18px; padding-bottom: 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
 .brand { display: flex; align-items: center; gap: 14px; }
-.brand img { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; }
+.brand img { width: 60px; height: 60px; display: block; }
 .brand span { font-size: 12px; letter-spacing: .34em; text-transform: uppercase; color: var(--gold-l); }
 .nav { display: flex; flex-wrap: wrap; align-items: center; gap: 26px; font-size: 13px; }
 .nav a { color: #D8CDB5; }
 .nav .login { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border: 1px solid var(--gold); font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink); }
 .nav form { margin: 0; }
+.nav button.login { background: none; cursor: pointer; font-family: var(--sans); }
+.nav button.login:hover, .nav a.login:hover { background: var(--gold); color: var(--bg); }
 .nav button.link { background: none; border: 0; color: #D8CDB5; cursor: pointer; padding: 0; font-size: 13px; }
 
 /* Meldungen */

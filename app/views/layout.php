@@ -6,7 +6,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= $title ? e($title) . ' – ' : '' ?>The Heritage Drivers</title>
 <meta name="description" content="The Heritage Drivers – eine private Fahrergesellschaft für klassische britische Automobile. Für Fahrer, Geniesser und Enthusiasten.">
-<link rel="icon" href="/assets/img/logo.jpg">
+<link rel="icon" type="image/png" href="/assets/img/favicon.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600&amp;display=swap">
@@ -15,7 +16,7 @@
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/"><img src="/assets/img/logo.jpg" alt=""><span>The Heritage Drivers</span></a>
+    <a class="brand" href="/"><img src="/assets/img/emblem.png" alt="" width="60" height="60"><span>The Heritage Drivers</span></a>
     <nav class="nav" aria-label="Hauptnavigation">
       <?php if ($me): ?>
         <a href="/mitglieder">Ausfahrten</a>
